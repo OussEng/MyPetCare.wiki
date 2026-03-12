@@ -61,6 +61,6 @@ Laravel (PHP) · PostgreSQL· Blade · Tailwind · Alpine.js · Docker
  
 ---
  
-> Pour le guide complet d'installation, consultez la page [README](https://github.com/OussEng/Veterinarian-project).
+> Pour le guide complet d'installation, consultez la page [README](https://github.com/OussEng/Veterinarian-project?tab=readme-ov-file#readme).
  
 ---
