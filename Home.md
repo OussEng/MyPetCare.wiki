@@ -5,7 +5,7 @@ Ce wiki couvre l'architecture du projet, ses fonctionnalités, la base de donné
  
 ---
  
-## 📌 À propos du projet
+## À propos du projet
  
 **My Little Pet** est une plateforme vétérinaire complète qui connecte les propriétaires d'animaux avec des vétérinaires. Elle propose trois espaces distincts selon le rôle de l'utilisateur : client, vétérinaire, et administrateur.
  
