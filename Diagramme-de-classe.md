@@ -6,6 +6,6 @@ Cette page présente le diagramme de classe de **My Little Pet**, modélisant le
  
 ## Diagramme
  
-![classDiag](https://github.com/user-attachments/assets/006ef99d-286a-431d-82b6-86c5458198a5)
+![classDiag](https://github.com/user-attachments/assets/485e501c-7955-4552-9f8e-5604483bb20f)
 
 ---
