@@ -3,7 +3,7 @@
 ---
  
 ## Schéma relationnel
-![digramme BDD](https://github.com/user-attachments/assets/87f8c34d-5817-40c3-b844-a63e1bb45802)
+![digramme BDD](https://github.com/user-attachments/assets/485e501c-7955-4552-9f8e-5604483bb20f)
 ---
 ## Gestion des rôles
  
