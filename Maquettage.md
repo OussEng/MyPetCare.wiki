@@ -24,5 +24,5 @@ Les wireframes définissent la structure et la disposition des éléments de cha
  
 Les maquettes représentent le design final de l'application avec les couleurs, la typographie et les éléments visuels définitifs. Elles sont statiques et servent à valider l'apparence visuelle avant le développement.
  
-![Maquette](https://github.com/user-attachments/assets/f0913d85-a946-4030-9f4b-809fc66ccbfe)
+![Maquette](https://github.com/user-attachments/assets/98504c12-db1a-4c6b-9cf0-658c42e582ba)
 ---
