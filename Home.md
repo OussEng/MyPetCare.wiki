@@ -57,6 +57,11 @@ Laravel (PHP) · PostgreSQL· Blade · Tailwind · Alpine.js · Docker
 | Page | Description |
 |------|-------------|
 | [Home](Home) | Vue d'ensemble du projet *(cette page)* |
+| [Architecture](https://github.com/OussEng/Veterinarian-project/wiki/Architecture) | Architecture du projet |
+| [Authentification](https://github.com/OussEng/Veterinarian-project/wiki/Authentification-et-r%C3%B4les) | Authentification et rôles |
+| [Base de données](https://github.com/OussEng/Veterinarian-project/wiki/Base-de-donn%C3%A9es) | Base de données |
+| [Diagramme de classe](https://github.com/OussEng/Veterinarian-project/wiki/Diagramme-de-classe) | Diagramme de classe |
+| [Maquettage](https://github.com/OussEng/Veterinarian-project/wiki/Maquettage) | Conception visuelle de projet |
 
  
 ---
