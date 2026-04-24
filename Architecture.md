@@ -146,7 +146,7 @@ class AnimalResponseDTO
  
 ## Choix techniques
  
-**Blade** — rendu intégralement côté serveur. Au démarrage du projet, l'objectif était de maîtriser Laravel en profondeur avant d'y ajouter un framework JavaScript. Blade permet un rendu SSR simple et cohérent avec l'écosystème Laravel.
+**Blade** — rendu intégralement côté serveur, cohérent avec l'écosystème Laravel.
  
 **Alpine.js** — pour les interactions dynamiques légères (menus, filtres, modals) sans introduire un framework JS complet.
  
