@@ -1,13 +1,13 @@
-# My Little Pet — Wiki
+# My Pet Care — Wiki
  
-Bienvenue sur le wiki officiel de **My Little Pet**, une application web fullstack dédiée à la gestion vétérinaire.  
+Bienvenue sur le wiki officiel de **My Pet Care**, une application web fullstack dédiée à la gestion vétérinaire.  
 Ce wiki couvre l'architecture du projet, ses fonctionnalités, la base de données, et les détails techniques.
  
 ---
  
 ## À propos du projet
  
-**My Little Pet** est une plateforme vétérinaire complète qui connecte les propriétaires d'animaux avec des vétérinaires. Elle propose trois espaces distincts selon le rôle de l'utilisateur : client, vétérinaire, et administrateur.
+**My Pet Care** est une plateforme vétérinaire complète qui connecte les propriétaires d'animaux avec des vétérinaires. Elle propose trois espaces distincts selon le rôle de l'utilisateur : client, vétérinaire, et administrateur.
  
 **Stack technique :**  
 Laravel (PHP) · PostgreSQL· Blade · Tailwind · Alpine.js · Docker
