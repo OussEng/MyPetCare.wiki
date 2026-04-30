@@ -1,6 +1,6 @@
 # Maquettage
  
-Cette page présente le processus de conception visuelle de **My Little Pet**.
+Cette page présente le processus de conception visuelle de **My Pet Care**.
  
 ---
  
